@@ -1,0 +1,182 @@
+body{
+background-image: url('https://media.giphy.com/media/3ov9jQWd5qhiUSPDri/giphy.gif');
+}
+header{
+    background-color: blue;
+    padding: 5px;
+    font-size:50px;
+    color: aliceblue;
+
+    
+
+}
+.section2{
+    margin-left: 250px;
+
+}
+.hover-box:hover {
+      background-color: rgb(8, 8, 243);
+      color:skyblue; / Optional:makes text readable on dark green /
+    }
+    
+.hover-box {
+ background-color:skyblue;
+ font-size: 20px;
+ color: black;
+ cursor: pointer;
+ padding: 10px;
+ border:none ;
+ margin-left: 20px;
+}
+h1{
+    text-size-adjust:inherit ;
+    font-size: 30px;
+    margin: 30px;
+    color: white;
+    font-style:sans-serif;
+}
+.img1 {
+        height: 200px;
+        width: 200px;
+        border-radius: 100px;
+        margin-left: 600px;
+        animation: spin 20s linear infinite;
+}
+    @keyframes spin {
+        from {
+            transform: rotate(0deg);
+        }
+        to {
+            transform: rotate(360deg);
+        }
+    }
+.section3{
+font-size: 30px;
+font-style: italic;
+background-color: skyblue;
+font-weight: lighter;
+font: 1.5em sans-serif;
+}
+.section4{   
+    background-color:#F5F1DC;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: lighter;
+    font: 1.5em sans-serif;
+    
+}
+.faq-container {
+  max-width: 700px;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+}
+
+.accordion-item {
+  border-bottom: 1px solid #ccc;
+}
+
+.accordion-question {
+  background: skyblue;
+  padding: 15px;
+  width: 100%;
+  text-align: left;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition:0.3s ease;
+}
+
+.accordion-question:hover {
+  background-color: skyblue;
+  cursor: pointer;
+}
+
+.accordion-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  background:#F5F1DC ;
+  padding: 0 15px;
+}
+
+.accordion-answer p {
+  margin: 15px 0;
+}
+form{
+  text-align: left;
+  margin: 20px
+  color #F5F1DC;
+
+}
+
+input[type='text'], input[type='email'], textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+} 
+input[type='submit'] {
+  background-color: skyblue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+input[type='submit']:hover {
+  background-color: blue;
+}
+footer{
+    background-color: blue;
+    padding: 10px;
+    text-align: center;
+    color: aliceblue;
+    font-size: 20px;
+    margin-top: 20px;
+}
+nav{
+    margin-left: 500px;
+    font-size: 20px;
+    font-style: italic;
+    color: white;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    margin: 20px;
+}
+.section5{
+    background-color: #F5F1DC;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: lighter;
+    font: 1.5em sans-serif;
+  
+}
+button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+
+  button:hover {
+    background-color: #0056b3;
+  }
+
+.img2{
+  width: 30px;
+  height:30px ;
+  text-align:none;
+  margin:1git add0px;
+  border-radius: 25px;
+  border: 30px;
+
+
+
+
+}

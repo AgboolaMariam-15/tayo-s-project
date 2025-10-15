@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- this is my head -->
+<head>
+ <title>BATCRYPTIX</title>
+<!-- this is my link fot=r external css -->
+</head><link rel="stylesheet" href="tayo.css">
+
+
+<!-- this is my body -->
+<body>
+    <!-- this is my header -->
+    <header>BATCRYPTIX
+        <!-- this is my button tag -->
+        <section2 class="section2">
+     <button class="hover-box" type="button" onclick="home()">Home</button>
+     <button class="hover-box" type="button" onclick="about()">About Me</button>
+     <button class="hover-box" type="button" onclick="portfolio()">Portfolio</button>
+     <button class="hover-box" type="button" onclick="gallery()">Gallery</button>
+     <button class="hover-box" type="button" onclick="FAQ()">FAQ</button>
+     <button class="hover-box" type="button" onclick="contact()">Contact</button>
+        </section2>
+    </header>
+    <!-- this is my id -->
+    <div id="demo">
+      <h1>HELLO!!!<br>MY NAME IS <br><B>BATCRYPTIX</B> <br>passionate,dedicated and professional<br> <B>DATA AND CRYPTO ANALYST</B></h1> 
+      <img src='IMAGE.jpg'alt='rotating image' class="img1"></div>
+<section1>
+
+      <!-- this is my script -->
+    <script>
+        // this is my home page
+
+let home= () => {
+  document.getElementById("demo").innerHTML = "<h1>HELLO!!!<br> MY NAME IS<br> <B>BATCRYPTIX</B>,<br> passionate,dedicated and professional<br> <B>DATA AND CRYPTO ANALYST</B></h1> <img src='IMAGE.jpg'alt='rotating image' class='img1'>";
+}
+// this is my about page
+let about= () => {
+ document.getElementById("demo").innerHTML = "<h3 class='section3'><b>PROFILE:</b> Analytical and detail-oriented aspiring Data Analyst with a strong foundation in data visualization, research, and reporting. Skilled in working with datasets using Excel, Python, and Tableau. Passionate about turning data into insights that drive smarter decision-making.<br><h4 class='section4'><p><b>SKILLS</b></p>• Data Analysis: Excel, Pandas (Python), SQL (beginner)<br>• Visualization: Tableau, Power BI (beginner)<br>• Research & Reporting: Strong presentation and documentation skills<br>• Soft Skills: Problem-solving, critical thinking, communication<br><h4><h3 class='section3'><p><b>Projects</b></p>• Sales Dashboard (Tableau): Built an interactive dashboard visualizing regional sales performance.<br>• Population Trends (Excel & Python): Cleaned and analyzed demographic dataset, highlighting growth patterns.<br>• Mock Business Reports: Created structured analyses summarizing financial and operational trends.</h3><h4 class='section4'><p><b>Education</b></p>Bachelor’s Degree: (Ongoing)<br>University name: OBAFEMI AWOLOWO UNIVERSITY<br>Course: Law<h4><h3 class='section3'><p><b>Certifications / Training</b></p>• Data Analytics with Excel – Coursera / Udemy (In Progress)<br>• SQL for Beginners – (In Progress)</h3><h4 class='section4'><p><b>Crypto Analyst CV</b></p>Profile: Crypto Analyst with a strong focus on market research, tokenomics, and liquidity analysis. Experienced in tracking token launches, community engagement, and market trends within the Web3 ecosystem. Passionate about blockchain innovation and applying data-driven insights to crypto markets.</h4><h3 class='section3'><p><b>Skills</b></p>• On-Chain Research Tools: DEXTools, Etherscan, Dexscreener<br>• Tokenomics & Liquidity Analysis<br>• Market Analysis & Reporting<br>• Community Engagement: Telegram, Discord, Twitter/X<br>• Data Visualization: Tableau, Excel<br>• Research & Critical Thinking</h3><h4 class='section4'><p><b>Experience</b></p>• Community Contributor – Web3 Projects: Supported project launches through raids, communitymcalls, and promotional campaigns. Drafted short analyses on project sustainability and liquidity strategies. Assisted in tracking token price action, volume, and social sentiment.<br><br>• Independent Crypto Market Research: Analyzed on-chain data for tokens on Ethereum and Base. Summarized mechanics of airdrops, buybacks, and liquidity pools. Built simple dashboards to visualize token performance and trading activity.</h3><h4 class='section3'><p><b>Certifications / Training</b></p>• Intro to Blockchain & Cryptocurrency – Binance Academy (Ongoing)<br>• Data Analytics Foundations – Coursera (Ongoing)</h4></h1>";
+}
+// this is my portfolio page
+let portfolio= () => {
+ document.getElementById("demo").innerHTML = "<h1></h1>";
+}
+// this is my gallery page
+let gallery= () => {
+ document.getElementById("demo").innerHTML = "<h1></h1>";
+}
+// this is my FAQ page
+let FAQ = () => {
+  document.getElementById("demo").innerHTML = `
+    <div class="faq-container">
+      <h2>FAQ</h2>
+
+      <h3 class='section4'>--- CAREER AND SKILLS
+      ${accordionItem("What services do you offer?", "Product Knowledge, Communication")}
+      ${accordionItem("How can I place an order?", "Customer Service, Instructional Communication")}
+      ${accordionItem("What payment methods do you accept?", "Financial Literacy, Communication")}
+      ${accordionItem("How long does delivery take?", "Logistics Knowledge, Customer Service")}
+      ${accordionItem("Do you offer international shipping?", "Logistics, International Trade Knowledge")}
+      ${accordionItem("What is your return policy?", "Policy Knowledge, Customer Service")}
+      ${accordionItem("How can I track my order?", "Technical Support, Communication")}
+      ${accordionItem("Can I cancel or change my order after placing it?", "Customer Service, Problem-Solving")}
+      ${accordionItem("Do you offer discounts or promotions?", "Marketing Knowledge, Communication")}
+      ${accordionItem("How do I contact customer support?", "Communication, Customer Service")}
+</h3>
+      <h3 class='section4'>--- PERSONAL AND DEEP 
+      ${accordionItem("One experience that fundamentally changed the way you see the world?", "Overcoming a challenge shifted my perspective entirely.")}
+      ${accordionItem("When do you feel most like your true self?", "I feel authentic when analyzing data.")}
+      ${accordionItem("What’s a fear you rarely talk about but still carries weight in your life?", "My fear of failure still holds me back.")}
+      ${accordionItem("What do you most often pretend to be okay with but secretly aren’t?", "I pretend to be fine with criticism, but it's tough.")}
+      ${accordionItem("What kind of love or support do you crave the most, but rarely ask for?", "I crave emotional support from loved ones deeply.")}
+      ${accordionItem("Who in your life do you feel you’ve disappointed the most—and why?", "I feel I've disappointed my parents with my choices.")}
+      ${accordionItem("What memory brings you the most pain, even if you've tried to let it go?", "A past heartbreak still brings me pain.")}
+      ${accordionItem("What do you want people to understand about you that they often miss?", "I wish people saw my creative, caring side.")}
+      ${accordionItem("If you could ask your younger self one question, what would it be?", "I'd ask myself to be more patient.")}
+      ${accordionItem("What are you still holding onto that’s keeping you from growing?", "I'm holding onto fear of change.")}
+</h3>
+      <h3 class='section4'>--- FUN AND QUIRK
+      ${accordionItem("What's the weirdest food combination you've ever tried?", "Rice, Spaghetti and Yam.")}
+      ${accordionItem("If you were a superhero, what would your superpower be?", "Ability to fly.")}
+      ${accordionItem("What's the most spontaneous thing you've ever done?", "Smiling.")}
+      ${accordionItem("If animals could drive, which animal would be the worst driver?", "Monkey.")}
+      ${accordionItem("If you could switch lives with someone for a day, who would it be?", "Elon Musk.")}
+      ${accordionItem("What's the strangest dream you've ever had?", "Becoming Avatar the last airbender.")}
+      ${accordionItem("If you could have any fictional character as your BFF, who would it be?", "Lucifer.")}
+      ${accordionItem("What's your favorite way to procrastinate?", "Abandoning something.")}
+      ${accordionItem("If you could turn any activity into an Olympic sport, what would it be?", "Abusing.")}
+</h3>
+    </div>
+  `;
+
+  // Attach event listeners to newly created accordion questions
+  document.querySelectorAll('.accordion-question').forEach(button => {
+    button.addEventListener('click', () => {
+      const answer = button.nextElementSibling;
+      const isOpen = answer.style.maxHeight;
+
+      // Close all
+      document.querySelectorAll('.accordion-answer').forEach(a => {
+        a.style.maxHeight = null;
+      });
+
+      // Toggle clicked
+      if (!isOpen || isOpen === '0px') {
+        answer.style.maxHeight = answer.scrollHeight + "px";
+      }
+    });
+  });
+};
+
+// Helper function to generate accordion item
+function accordionItem(question, answer) {
+  return `
+    <div class="accordion-item">
+      <button class="accordion-question">${question}</button>
+      <div class="accordion-answer"><p>${answer}</p></div>
+    </div>
+  `;
+}
+
+// this is my contact page
+let contact= () => {
+ document.getElementById("demo").innerHTML = "<h1><sectiom5><form action='mailto:akintolaifa25@gmail.com'method='post' enctype='text/plain'><label for='fname'>Full Name:</label><br><input type='text'id='fname' name='fname' value='Text input'><br><label for='fname'>Email Address:</label><br><input type='text' id='fname'name='fname' value='Email input'><br><label for='fname'>What can we do for you?:</label><br><textarea id='message' name='message' rows='5' style='width:100%; resize:none; overflow:hidden;''>Message me</textarea><br><button type='button' onclick='alert(\'sent\')>Submit</button></form><section5>  <a href='https://x.com/Batcryptix?s=09' target class='section6'><img src='data:image/png;base64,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'class=img2></a><a href='https://x.com/Batcryptix?s=09' target class='section6'><img src='data:image/png;base64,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' class='img2'></a><a href='https://github.com/akint25' target class='section6'><img src='data:image/png;base64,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' class='img2'></a></h1>";
+}
+
+
+</script>
+
+
+
+</section1>
+</section1>
+</body>
+</html>
